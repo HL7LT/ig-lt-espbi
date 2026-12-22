@@ -80,11 +80,13 @@ parameters:
   # openehr: true
 
   # multi-lingual support
-  i18n-default-lang: en
-  i18n-lang: 
-    - lt
-  translation-sources:
-    - input/translations/lt
+  # Lithuanian pages are off: there are no translations yet, and generating every page twice
+  # makes the IG too large for build.fhir.org. To turn them on, add translations and restore:
+  #   i18n-default-lang: en
+  #   i18n-lang:
+  #     - lt
+  #   translation-sources:
+  #     - input/translations/lt
 
 #   validation: [allow-any-extensions, no-broken-links]
 #
